@@ -87,3 +87,8 @@ CH0087_home: {
   },
 ```
 一般只需要复制此文件, 并修改其中的`spine name`, `fadeTime`, `scale`即可.
+
+`spine name`可通过如下步骤获取:
+- 在播放器库播放l2d对应的具体剧情文件
+- 在控制台输入`baStore.l2dSpineUrl`, 获取如`https://yuuka.cdn.diyigemt.com/image/ba-all-data/spine/Shiroko_home/Shiroko_home.skel
+`的url, 其中Shiroko_home极为`spine name`
