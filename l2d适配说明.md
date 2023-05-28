@@ -92,3 +92,7 @@ CH0087_home: {
 - 在播放器库播放l2d对应的具体剧情文件
 - 在控制台输入`baStore.l2dSpineUrl`, 获取如`https://yuuka.cdn.diyigemt.com/image/ba-all-data/spine/Shiroko_home/Shiroko_home.skel
 `的url, 其中Shiroko_home极为`spine name`
+
+# l2d to do
+- [] 特效配置项添加
+- [] secondFadeTime to fade[], 目前两个fade足够应付全部, 但万一呢
