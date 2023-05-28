@@ -96,3 +96,4 @@ CH0087_home: {
 # l2d to do
 - [ ] 特效配置项添加
 - [ ] secondFadeTime to fade数组, 目前两个fade足够应付全部, 但万一呢
+- [ ] 语音配置项,=能不修改spine总归是更好的
