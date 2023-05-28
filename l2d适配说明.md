@@ -94,5 +94,5 @@ CH0087_home: {
 `的url, 其中Shiroko_home极为`spine name`
 
 # l2d to do
-[ ] 特效配置项添加
+-[ ] 特效配置项添加
 -[] secondFadeTime to fade[], 目前两个fade足够应付全部, 但万一呢
